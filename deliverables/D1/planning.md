@@ -74,8 +74,10 @@ Do a team-building activity in-person or online. This can be playing an online g
 * Share at least three fun facts from members of you team (total not 3 for each member).
 1. One of our members grew up in Czech Republic.
 2. One of our members was an All-State swimmer in Illinois. 
-3. One of members flew their two cats from Canada back to China. 
-<Insert photo here>
+3. One of members flew their two cats from Canada back to China.
+
+Playing a multiplayer golfing game: 
+![image](https://github.com/csc301-2024-s/19-morLAB/assets/75044178/d79db55b-8857-412d-914a-2fc347159024)
 
 #### Q7: What are the roles & responsibilities on the team?
 
