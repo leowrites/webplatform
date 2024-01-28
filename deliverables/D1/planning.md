@@ -69,13 +69,11 @@ Briefly describe which option you have agreed to.
 #### Q6: Have you met with your team?
 
 Do a team-building activity in-person or online. This can be playing an online game, meeting for bubble tea, lunch, or any other activity you all enjoy.
-* Get to know each other on a more personal level.
-* Provide a few sentences on what you did and share a picture or other evidence of your team building activity.
-* Share at least three fun facts from members of you team (total not 3 for each member).
 1. One of our members grew up in Czech Republic.
 2. One of our members was an All-State swimmer in Illinois. 
 3. One of members flew their two cats from Canada back to China.
 
+We will be doing a team lunch in the week of Jan 29th, where we will be able to see each other in person for the first time.
 Playing a multiplayer golfing game: 
 ![image](https://github.com/csc301-2024-s/19-morLAB/assets/75044178/d79db55b-8857-412d-914a-2fc347159024)
 
@@ -125,21 +123,28 @@ List/describe the artifacts you will produce in order to organize your team.
     3. Other supporting documents, 
  * Task Tracking and Management
    * Use Linear for task board and task tracking. (give TA access)
-   * Use Confluence for high-level milestones (asked for by our partners).
+   * Use Confluence for high-level milestones (our partner requires this)
    * Each backend/frontend team will discuss tickets and what to be worked on, and synchronize on a weekly basis
  * Task prioritization
    * We will rank tasks with four priorities: low, medium, high and urgent
-     * low: contains tasks that are least urgent.
+     * low: contains tasks that are least urgent, and are non-blocking to other tasks.
      * medium: tasks next in-line after all high priority tasks are completed.
      * high: contains tasks that should be completed before any low or medium priority tasks are worked on. For example, a task is of high priority if it may block other tasks, or a task is of high priority if it must be completed before the end of the milestone, or a task is of high priority if it is a core functionality for the MVP.
      * urgent: tasks that must be addressed right away. For example, a hot fix that needs to be patched and deployed ASAP.
  * How do tasks get assigned to team members?
     * Give time estimation and difficulty on each task, assign to each team member given their current workload.
     * For example, we can give time estimate for a task such as "10 hours", and a difficulty on the range between [1, 5]
+    * This allows us to set expectaions for specific tasks, and how confident we feel towards them. It would allow each person to pick up a fair share of work, but also identify the tasks that are potentially more challenging, and may require more than one person to work on.
  * How do you determine the status of work from inception to completion?
     * For milestones, decide what requirements is needed to mark the milestone as "completed"
-    * Requirements could be bug fixes or new features
-    * For each requirement, if the requirement is large, break it down into smaller tasks.
+    * For each requirement, if the requirement is large, break it down into smaller tasks. On GitHub issues(similarly for Linear), you can break a task down into smaller tasks using check lists. You can then link each smaller task to a issue/pull request. You can visualize how many small tasks are completed, and how many more needs to be complete for a big task to finish.
+    * We would define few statuses for tracking:
+        1. Not started: the task is in the backlog and yet to be assigned
+        2. In progress: the task is currently being worked on
+        4. Blocked: the task is blocked by a task and no further progress could be made before the blocker is merged
+        3. Need review: the task owner as declared the task to be complete, and they required a code review and testing. If the reviewer requested a change, then the status is returned to "In progress"
+        5. Approved: the reviewer approved the code, and it's ready to be merged
+        6. Merged: the task is complete and merged
 
 #### Q10: What are the rules regarding how your team works?
 **Communications**
