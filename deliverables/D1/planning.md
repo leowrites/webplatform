@@ -167,22 +167,13 @@ List/describe the artifacts you will produce in order to organize your team.
 
 ## Organisation Details
 
-#### Q11. How does your team fit within the overall team organisation of the partner?
-* Given the team structure of your partner, what role do you think your team will play?
-* Examples include product development that includes developing new features, or quality assurance that includes developing features that test the product reliability, or software maintenance that includes fixing crucial bugs in the product.
-* Provide examples of why you think you fit this role.
+#### Q11.
 
 Our partner has a working simulation backend written in C++. Our web application (to be built in Django) is a brand new product that will communicate with the existing backend to generate data. Our web application will use the generated data to generate plots to display for the users. We are NOT responsible of modifying the C++ code.
+Our partner gave us access to a repository with a starter Django code and we will working on top of that. For the front-end we decided to use React and not Django templates.
 
-#### Q12. How does your project fit within the overall product from the partner?
-
-* Look at the big picture of the product and think about how your project fits into this product.
-* Is your project the first step towards building this product? Is it the first prototype? Are you developing the frontend of a product whose backend is developed by the partner? Are you building the release pipelines for a product that is developed by the partner? Are you building a core feature set and take full ownership of these features?
-* You should also provide details of who else is contributing to what parts of the product, if you have this information. This is more important if the project that you will be working on has strong coupling with parts that will be contributed to by members other than your team (e.g. from partner).
-* You can be creative for these questions and even use a graphical or pictorial representation to demonstrate the 
+#### Q12
 
 Our product is meant to make the simulation tool more accessible to non-technical users and easier to use (i.e. by interacting with a UI instead of modifying text files and running an executable) by exposing the backend through a web application. The web application is to be on-premise and hosted on the cloud (AWS is our partner's recommendation).
-
-<!-- TODO: discuss about backend and frontend side of the app -->
 
 Our product is a first-step to building this product.
