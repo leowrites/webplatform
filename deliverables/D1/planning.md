@@ -15,6 +15,8 @@
    For example: This is not the time or the place to talk about which programming language and/or framework you are planning to use.
  * **Feel free (and very much encouraged) to include useful diagrams, mock-ups and/or links**.
 
+<img src="mockup.png" width="1000">
+
 #### Q2: Who are your target users?
 
   > Short (1 - 2 min' read max)
