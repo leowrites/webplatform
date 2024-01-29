@@ -1,7 +1,7 @@
 Member number,utorid,Student name,Githubid,Status,Role,Description,Motivation
-1,lessar26,Pierre-William Lessard,PierreLessard,enrolled,
-2,kohmax,Max Ming Yi Koh,maxkmy,enrolled,Backend/Infrastructure,"Working on Django backend, cloud, and DevOps tools",
-3,liusiq25,Siqi Liu,leowrites,enrolled,Backend/Infrastructure,"Working on Django backend, cloud, and DevOps tools",
+1,lessar26,Pierre-William Lessard,PierreLessard,enrolled,"Frontend & Communications Officer","Working on UI/UX, and acting as main communication liaison with our partners","Pierre is also an experience frontend engineer, and having been a Project Lead on a project before, he has experience communicating with stakeholders and is perfect for the role of communication liaison."
+2,kohmax,Max Ming Yi Koh,maxkmy,enrolled,Backend/Infrastructure,"Working on Django backend, cloud, and DevOps tools","Max is interested in working on backend and infrastructure because he is interested in learning a new tech stack, as well as his prior experiences using some of the languages that we will be using on the backend side."
+3,liusiq25,Siqi Liu,leowrites,enrolled,Backend/Infrastructure,"Working on Django backend, cloud, and DevOps tools","Leo has worked in both frontend and backend, and is well-versed in both. He's particuarly intrigued by the unique backend that this project entails as one that is unlike any project he's worked on, and is very excited to work on this project's backend."
 4,lijust21,Justin Li,justinwli930,enrolled,Backend/Infrastructure,"Working on Django backend, cloud, and DevOps tools","Having worked in both frontend and backend, Justin prefers backend. The infrastructure aspect is extremely exciting, as he has a lot to learn on the cloud & infrastruct re side." 
-5,wangja44,Jason Wang,jasonfyw,enrolled,undecided
-6,mart1536,Juan Martin Gomez de Aguero,JuanDeAguero,enrolled,undecided
+5,wangja44,Jason Wang,jasonfyw,enrolled,Frontend,"Working on UI/UX","Jason is a preferred frontend engineer, he's extremely experienced in it and can make the most out of his contributions with it."
+6,mart1536,Juan Martin Gomez de Aguero,JuanDeAguero,enrolled,"Frontend & PL","Working on UI/UX, in charge of creating tickets for everyone, but we will be discussing tickets as a group","Juan is an experienced frontend engineer, and prefers it to backend. He's also interested in taking on a more leadership role within the team that he hasn't done in a formal setting before."
