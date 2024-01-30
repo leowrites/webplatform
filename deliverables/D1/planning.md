@@ -88,9 +88,28 @@ There are several reasons why a user will choose morPOP over existing open-sourc
 
 #### Q5: Have you decided on how you will build it? Share what you know now or tell us the options you are considering.
 
-TODO
+**Tech Stack**
+- Backend 
+	- Django: We will use DRF to implement REST endpoints that will serve as an API. This will allow us to integrate with it through the React frontend or through HTTPs requests. Django's ORM will be helpful for the backend to interact with the MySQL database. The backend will also ensure the security of the app through authentication, authorization, data sanitization and validation.  
+- Database
+	- MySQL: MySQL is our client's preferred database for storing users, and metadata and configuration of simulation jobs.
+- Frontend 
+	- React (NextJS): We will use React to build a mobile responsive, intuitive user interface that will allow easy viewing and creation of simulation jobs. We will stream simulation logs to the UI for the users while the jobs are being executed.
+- DevOps
+	- Docker: We will use Docker to containerize our applications, ensuring consistency across environments (e.g. development, testing, and production environments). Containerization will also allow us to break the application down into small, and independently deployable services.
+
+**Architectural Diagram**
+![web application architecture](architecture.png)
+
+**Deployment**
+- Client wants the app to run on-premise and over the cloud.
+- For on-premise, the client will need to deploy the containzeried job scheduler and processor. Upon deployment, we will configure the web service to detect which enviornment it's in.
+- For deployment over the cloud:
+	- Separated Docker containers for web service and job processing worker nodes.
+	- Deployed on AWS in the form of microservices with load balancing functionalities.
 
 ----
+
 ## Intellectual Property Confidentiality Agreement 
 
 You will only reference the work you did in your resume, interviews, etc. You agree to not share the code or software in any capacity with anyone unless your partner has agreed to it.
