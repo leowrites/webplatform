@@ -4,22 +4,21 @@
  
 #### Q1: What is the product?
 
-A full-stack Django application that serves as a front-end UI for a C++ API engine that runs morPOP simulations on the backend and stores the data in a database system.</br>
+A full-stack Django application that serves as a front-end UI for a C++ API engine that runs morPOP simulations on the backend and stores the data in a database system.
 
-Goals:
+**Goals**
 * User friendly UI for the customers to submit simulation jobs, review previous jobs, and share results with peers.
 * Out-of-box analytics for simulation jobs.
 * Seggregation of the Django app from the container(s) that run the simulation model.
 * Secure authentication and access management for users.
 * Capability to run the application both on cloud platforms and on-premise.
-</br>
 
-Milestones:
+**Milestones**
 * Application architectural design, database ER diagram, and UX prototype.
 * Full implementation of the application for on-premise.
-* Full implementation of the application on AWS cloud.</br>
+* Full implementation of the application on AWS cloud.
 
-Requirements:
+**Requirements**
 * Seggregation of the container(s) that run the simulation model from the django application.
 * Secure authentication.
 * Users should be able to grant access (share) to their simulations to other users.
