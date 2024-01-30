@@ -145,7 +145,8 @@ You will only reference the work you did in your resume, interviews, etc. You ag
 3. One of members flew their two cats from Canada back to China.
 
 We will be doing a team lunch in the week of Jan 29th, where we will be able to see each other in person for the first time.
-Playing a multiplayer golfing game: 
+
+However before that, we played a multiplayer golfing game on Discord after our first meeting: 
 ![golfing on discord](discord-meeting.png)
 
 #### Q7: What are the roles & responsibilities on the team?
@@ -209,7 +210,7 @@ Playing a multiplayer golfing game:
 	* The communication officer will communicate online with partners on a weekly basis to given an update of the team's progress.
 * If you have a partner project, what is your process for communicating with your partner?
 	* Slack channels are used to ask quick questions or get clarification from partners.
-	* Online meetings are used for the communication office to provide an update to the partner.
+	* Online meetings are used for the communication officer to provide an update to the partner.
  
 **Collaboration (Share your responses to Q8 & Q9 from A1)**
 * How are people held accountable for attending meetings, completing action items? Is there a moderator or process?
@@ -222,12 +223,14 @@ Playing a multiplayer golfing game:
 
 #### Q11. How does your team fit within the overall team organisation of the partner?
 
+* We will work alongside our partners. Most of our developments will be done independently, but we will collaborate with our partner on key decisions to ensure we are all on the same page.
 * Our partner has a working simulation backend written in C++. Our web application (to be built in Django) is a brand new product that will communicate with the existing backend to generate data. Our web application will use the generated data to generate plots to display for the users.
 * We are NOT responsible of modifying the C++ code.
 * Our partner gave us access to a repository with a starter Django code and we will working on top of that. For the front-end we decided to use React and not Django templates.
 
 #### Q12. How does your project fit within the overall product from the partner?
 
+* We are the first team to work on this web service with the goal of making our partner's C++ simulation user friendly and available to the public. They expect this project along with their cutting edge simulation model to last a long time and make significant impact by assiting Canadian health officials, epidemiologists, public policy-makers, and healthcare engineers.
 * Our product is meant to make the simulation tool more accessible to non-technical users and easier to use (i.e. by interacting with a UI instead of modifying text files and running an executable) by exposing the backend through a web application.
 * The web application is to be on-premise and hosted on the cloud (AWS is our partner's recommendation).
 * Our product is a first-step to building this product.
