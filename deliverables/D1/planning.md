@@ -169,8 +169,8 @@ Playing a multiplayer golfing game:
 **Communications**
 * What is the expected frequency? What methods/channels will be used?
 	* Slack channels are monitored by partners but we are expected to strive to work as independently as possible. There is no expected frequency for communication over Slack.
-	* Internally, the team members will use Discord groupchats and direct messaging for everyday communication that do not require the attention of the partners.
-	* Communication officer will communicate online with partners on a weekly basis to given an update of the team's progress.
+	* Internally, the team members will use Discord group chats and direct messaging for everyday communication that do not require the attention of the partners.
+	* The communication officer will communicate online with partners on a weekly basis to given an update of the team's progress.
 * If you have a partner project, what is your process for communicating with your partner?
 	* Slack channels are used to ask quick questions or get clarification from partners.
 	* Online meetings are used for the communication office to provide an update to the partner.
@@ -188,7 +188,7 @@ Playing a multiplayer golfing game:
 
 * Our partner has a working simulation backend written in C++. Our web application (to be built in Django) is a brand new product that will communicate with the existing backend to generate data. Our web application will use the generated data to generate plots to display for the users.
 * We are NOT responsible of modifying the C++ code.
-*Our partner gave us access to a repository with a starter Django code and we will working on top of that. For the front-end we decided to use React and not Django templates.
+* Our partner gave us access to a repository with a starter Django code and we will working on top of that. For the front-end we decided to use React and not Django templates.
 
 #### Q12. How does your project fit within the overall product from the partner?
 
