@@ -39,6 +39,21 @@ Requirements:
 - Simulated graphs are in the grey-colored boxes.
 
 #### Q2: Who are your target users?
+- **Persona**: Senior Policy Analyst Rachel
+  - **Background**
+    - Rachel holds a M.S. in data science. 
+    - She specializes in analyzing epidemiological data as a policy analyst.
+  - **Needs and Goals**
+    - Rachel wants to work with a simple and clean UI that acts as the interface of a complex and highly customized SEIR  (Susceptible-Exposed-Infectious-Removed) model.
+    - Rachel wants to share the results of her simulation easily through URL links for her colleagues to view results of her simulations.
+    - Rachel wants to use the graphs generated from simulation to develop and suggest data-informed health policies.
+- **Persona**: Researcher Allen
+  - **Background**
+    - Allen holds a Ph.D. in the field of infectious diseases. 
+    - Infectious diseases is also Allen's area of research.
+  - **Needs and Goals**
+    - Allen wants to use a SEIR models to quickly spin up multiple scenarios to support and refine his research hypothesis.
+    - Allen wants to embed simulation results in his report by using the PDF export features of the application.
 
 #### Q3: Why would your users choose your product? What are they using today to solve their problem/need?
 
