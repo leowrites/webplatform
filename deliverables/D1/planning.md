@@ -109,7 +109,7 @@ You will only reference the work you did in your resume, interviews, etc. You ag
 
 We will be doing a team lunch in the week of Jan 29th, where we will be able to see each other in person for the first time.
 Playing a multiplayer golfing game: 
-![image](https://github.com/csc301-2024-s/19-morLAB/assets/75044178/d79db55b-8857-412d-914a-2fc347159024)
+![golfing on discord](discord-meeting.png)
 
 #### Q7: What are the roles & responsibilities on the team?
 
