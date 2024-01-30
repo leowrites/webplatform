@@ -64,27 +64,45 @@ There are several reasons why a user will choose morPOP over existing open-sourc
 
 #### Q4: What are the user stories that make up the Minumum Viable Product (MVP)?
 
-* Read-Only User Stories
-	* Access to Completed Simulations:
-		* As a read-only user, I want to log in to the system so that I can access a list of previously completed simulation runs.
-		* Upon logging in, I need the ability to open and review any simulation runs that I have permission to access.
+**Formatting of Answer**
 
-* Admin User Stories
-	* Dashboard Access:
-		* As an admin, I want to log into a comprehensive dashboard to view metrics such as the number of completed and ongoing simulations, receive new messages, and browse through a list of previous simulations for in-depth review.
-	* Metadata Creation, Reading, Updating, and Deletion (CRUD):
-		* As an admin, I need to create, read, update, or delete parameter configurations that define unique scenarios for our simulation models (e.g., different vaccination strategies, social distancing policies).
-		* I want the flexibility to input and modify parameter sets using the user interface and the capability to upload files for batch updates.
-		* Access to a library of template metadata files is essential for efficient parameter setting.
-	* Simulation Job Submission:
-		* As an admin, I want to select a parameter configuration set, specify the required resources and the number of simulations, and submit the job for processing.
-	* Simulation Job Monitoring:
-		* For effective debugging, I need the ability to monitor ongoing simulation jobs, access detailed information about them, and review their log files.
-	* Simulation Job Analytics (Post-Completion):
-		* After a simulation job is completed, I want to be redirected to a specialized dashboard where I can engage with a suite of statistical analysis tools.
-		* These tools should enable me to review the results on a macro scale, break down the data by autonomous health authorities, and provide micro-level individual analytics.
-	* Comparison of Simulation Jobs:
-		* I want the ability to select sets of completed simulation jobs, choose specific metrics of interest, and evaluate whether the differences between these jobs are statistically significant.
+The acceptance criteria for a user story are indented by 1 additional level.
+
+**Read-Only User Stories**
+- **Access to Completed Simulations**: As a read-only user (i.e. users that cannot create simulation jobs), I want to log in to the system so that I can access a list of previously completed simulation runs.
+	- Given I am a read-only user, I should gain access to the system as a read-only user upon successful login.
+	- Once logged in, I should clearly see a menu showing the completed simulations that I have permission to access.
+	- I should be able to open a particular simulation run that I have permission to access for in-depth review.
+
+**Admin User Stories**
+- **Dashboard Access**: As an admin user (i.e. users that create and manage access to simulation jobs), I want to log in to a comprehensive dashboard summarizing the progress of my simulation jobs.
+	- Given I am an admin user, I should gain access to the system as an admin upon successful login.
+	- Once logged in, I should see a dashboard summariing the number of completed and ongoing jobs.
+	- I should be able to open and review any simulation I have ran for in-depth review.
+- **Metadata Creation, Reading, Updating, and Deletion (CRUD)**: As an admin, I need to create, read, update, or delete parameter configurations that define unique scenarios for our simulation models (e.g., different vaccination strategies, social distancing policies).
+	- Given I am an admin user, when I need to make quick and simple updates to metadata of simulations, I want the flexibility to modify such parameters through the UI (e.g. via a form).
+	- Given I am an admin user, when I want to make more complex metadata updates in batch, I should be able to upload metadata files instead of modifying metadata fields one-by-one through the UI.
+	- Given I am an admin user, when I create a new job, I should have access to a library of template metadata files for efficient parameter setting.
+- **Simulation Job Submission**: As an admin, I want to select a parameter configuration set, specify the required resources and the number of simulations, and submit the job for processing.
+	- Given I am an admin user, when creating a job, the system should provide a form where I can configure parameter configuration set, and parameter configuration for the simulation.
+	- The form should have a clearly labelled submit button or equivalent that initiates the processing of selected parameter configuration and submission detail.
+	- Upon successfully submitting the job, a confirmation message or error message must be displayed.
+- **Simulation Job Monitoring**: As an admin, I need the ability to monitor ongoing simulation jobs, access detailed information about them, and review their log files.
+	- Given I am an admin user, when opening and reviewing a simulation in-depth (after clicking on a simulation job in my dashboard), I should see information logs from the simulation being streamed in real-time.
+	- Given I am an admin user, when opening and reviewing a simulation in-depth (after clicking on a simulation job in my dashboard), there should be some clear badge or label indicating the state of a job (e.g. queued, running, completed, failed).
+- **Simulation Job Analytics (Post-Completion)**: As an admin, I want to streamline my workflow by conducting analysis of completed simulation jobs directly within the web application, eliminating the need to switch to external tools or platforms.
+	- Given I am an admin user, after a simulation job is completed, I want to be redirected to a specialized dashboard where I can engage with a suite of statistical analysis tools.
+	- These tools should enable me to review the results on a macro scale, break down the data by autonomous health authorities, and provide micro-level individual analytics.
+- **Comparison of Simulation Jobs**: As an admin, I want to compare the results of different simulation jobs.
+	- Given I am an admin user, in the dashboard I can see after logging in, I should be able to select multiple completed simulation jobs for comparison.
+	- Upon selecting these jobs for comparison, there should be a form where I can choose specific metrics of interest.
+	- Upon confirming the jobs and metrics to be compared, I should be redirected to a page that has evaluated the differences between the jobs and whether these differences are statistically significant.
+
+Here is a screenshot showing these user stories being integrated into our partner's Confluence page (in a more summarized manner) as proof that the user stories have been reviewed and accepted.
+
+<img src="user-stories.png" width="1000">
+
+Our partner's Confluence page is private. As a result, we are unable to share a link to this artifact.
 
 #### Q5: Have you decided on how you will build it? Share what you know now or tell us the options you are considering.
 
