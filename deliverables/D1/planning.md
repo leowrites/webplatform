@@ -170,6 +170,7 @@ However before that, we played a multiplayer golfing game on Discord after our f
 
 * You should have 2 meetings with your project partner (if you have one) before D1 is due. Describe them here:
 	* Unfortunately, we were only able to have 1 meeting with our project partner before D1 was due. The minutes will be attached in the appropriate folder.
+  * We will meet regularly with our partners. Currently, we have weekly meetings scheduled for Tuesday evenings - whether those meetings are in person or online will likely be different on a weekly basis. We will start with these meetings next week, and the exact time is TBD. Our partners will confirm an exact time with us later this week. 
 
 #### Q9: How will you organize your team?
 
