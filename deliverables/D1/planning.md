@@ -59,9 +59,9 @@ Requirements:
 
 There are several reasons why a user will choose morPOP over existing open-source models accessible through web applications like [covasim](https://app.covasim.org/).
 - **Advanced Model Capability**: Users would be drawn to a cutting-edge agent-based SEIR model, surpassing complexity and power offered by other models in the market.
-- **Persistent Simulations**: Simulations are persisted by the web application. This eliminates the need to rerun simulations, streamlining their workflow. 
+- **Persistent Simulations**: Simulations are persisted by the web application. This eliminates the need to rerun simulations, streamlining users' workflow. 
 - **Enhanced Security Features**: morPOP is an application build with security in mind. The platform will include robust authentication measures, and ensure that simulations is viewable only by their owners and users that the owner authorized to view these simulations. 
-- **Quality of Life Enhancement**: Theree are a wide variety of user-friendly features not found in other products. Users will benefit from conveniences like downloading graphs, receiving notifications upon job completion, and experiencing seamless mobile responsiveness.
+- **Quality of Life Enhancement**: There are a wide variety of user-friendly features not found in other products. Users will benefit from conveniences like downloading graphs, receiving notifications upon job completion, and experiencing seamless mobile responsiveness.
 
 #### Q4: What are the user stories that make up the Minumum Viable Product (MVP)?
 
