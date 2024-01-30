@@ -144,7 +144,7 @@ Playing a multiplayer golfing game:
 #### Q8: How will you work as a team?
 
 * When and where? Recurring or ad hoc? In-person or online?
-	* Weekly standups online, but we might do in person socials before/after.
+	* Weekly standups online, but we might in person socials before/after in which case we would do an in-person meeting.
 * What's the purpose of each meeting?
 	* Mostly our meetings will be progress checkins and planning meetings. We will also be splitting our group into frontend and backend teams that will have meetings amongst themselves in order to plan next steps as well - which will then be shared at full-group meetings.
 	* Other events could be coding sessions, code reviews, quick weekly sync meeting online, etc.

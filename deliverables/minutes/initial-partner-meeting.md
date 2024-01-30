@@ -1,0 +1,38 @@
+- Walkthrough for the morLAB Confluence page, contains:
+	- Project Introduction
+	- Requirements and their priorties
+	- Projected milestones
+	- Want us to add high-level milestone trackers in the Confluence page
+	- Preliminary user stories
+- Simulation model written in C++
+    - Only used as an executable
+- Thinking of using only Django templates as a frontend, open to using React though
+- Pandemic Simulation Model:
+    - uses openMPI
+    - each call = batch of simulation calls
+    - model param file
+- We want FE to edit the model param file on the fly before submitting a job
+- Agent based model (gets information from a community from public available data, and runs simulation based on that) - check `NL_modelParams_iso8_fk.txt` or other model param files
+    - model param files contain different information that require other files to simulate the community
+        - such as population, age distribution, number of houses,…, these are the params we want to expose to the FE, so they can upload these params
+- Simulation produces `csv` outputs in `/output`
+    - simulations are stochastic
+    - 000 files for first simulation, 002 files for 2nd simulation, etc..
+    - next 000 indicates the day
+- Use smaller population for dev work so we don’t wait for full size sample to run (takes a long time)
+- Interested in SEIR Epidemic Model
+    - Classifies users as “susceptible”, “exposed”, “infected”, “recovered”
+    - Aggregated information that we care about in simulated pandemic scenario
+- aggregation level
+    - in each `HarzardRate` csv, get information about each person
+    - care about home community id and health authority id
+- a script will aggregate the information for a given simulation (aggregate SEIR model by home community or health authority id)
+    - want to store the data in a DB
+- [Covasim](https://app.covasim.org/) Model (open source web application using Plotly)
+    - Recommended that we use Plotly, unless we have ideas in React we can share with them
+    - output are graphs - any react libraries?
+
+If you want something to be changed, submit a bug report 
+
+- while in development, are we running the simulations on our own machines?
+    - yes, but eventual goal is to move to cloud
