@@ -32,7 +32,7 @@ We want to build a full-stack Django application that serves as a front-end UI f
 
 Furthermore, the first milestone (ER diagrams and UX prototype) requested by our clients have been completed. 
 
-<img src="ER-diagram.png" alt="ER diagram">
+<img src="team-ER-diagram.png" alt="ER diagram">
 
 **TODO: link Figma and make it public for TA to access**
 
@@ -49,13 +49,27 @@ With this said, for this deliverable, none of our software interacts with the C+
 
 **Differences**
 - Additionally, our client has existing AWS infrastructure provisioned using Terraform. They have already created various cloud services (e.g. ECR, ECS, S3, IAM, etc.) that will be used by our team for future phases.
-- Notably, since ECS and ECR have already been set up, this is helpful in streamlining the deployment for subteams 1 and 2 who are responsible for building the backend. Subteam 3 is doing a separate deployment of their frontend application on **TODO: fill in where you're deploying the frontend**. 
+- Notably, since ECR (to store and shared Docker images) and ECS (to deploy Docker images pushed to ECR) have already been set up on AWS. This is helpful in streamlining the deployment process for subteams 1 and 2 who are responsible for building the backend. Subteam 3 is doing a separate deployment of their frontend application on **TODO: fill in where you're deploying the frontend**.
 
 ## 2. Division of the Project
 
 <!-- (Write 1-4 paragraphs on how you decided to divide the project and why. Explain the rationale behind your team's division of labor. If possible, include a software architecture diagram showing how each component connects to the others.) -->
 
-**ER Diagram**
+**Division of Work**
+- Subteam 1 is made up of Leo and Justin. At a high level (to be described in more detail in part 3), subteam 1 is working on the backend **TODO: fill in the entities your subteam is responsible for and built**.
+- Subteam 2 is made up of Max and Pierre. At a high level (to be described in more detail in part 3), subteam 2 is working on the backend by building the jobs entities and relationships with other entities (most notably, authorization of jobs). 
+- Subteam 3 is made up of Jason and Juan. At a high level (to be described in more detail in part 3), subteam 3 is working on the frontend by **TODO: fill in what you built**.
+
+**Rationale for Division**
+Since we are building a full-stack application, we had several options. Initially we considered having every subteam works as a full-stack engineer (i.e. is responsible for implementing both entities and relationships in the ER diagram, and the UI). However, considering that every member has different strengths and weaknesses, we decided that this method to divide work seems fair on the surface but may lead to some inefficiencies (of not using everyone's stregnths to the fullest extent). Additionally, having more teams to handle the backend models could potentially fragment each team's responsibilities into smaller components, leading to increased challenges and friction during the process of merging the backend code together. Thus, we decided that subteam 3 can work on the frontend while the 2 other subteams can work on the backend (based on our team member's tech stack preference and strengths). 
+
+**Rationale for Division of Backend Work**
+
+At a high level, there are different set of services we wanted to implement (where each set of service roughly corresponds to an entity). These services include token (for JWT token generation), user, job, job configuration, and simulation results. Our planning for the endpoints for each apps can be found in [this Google Docs](https://docs.google.com/document/d/1tZa4Rh3mZkSb05hmuu8zpAukg5fgjkyZNDTqYXnCF4o/edit) created by subteams 1 and 2. After brainstorming in the Google Docs linked above, we believed that the job service would be the most work intensive (as it has the most relationships with other entities as seen by outgoing edges from the `Job` entity in the ER diagram and the large number of planned endpoints). At the same time, we believed token and user services would be less complicated as much support is offered in Django natively. Lastly, the number of endpoints for the job service versus the other non-job services are roughly the same numerically. As a result, subteam 1 was assigned to work on non-job services while subteam 2 was assigned to work on the job service.
+
+**Rationale for Frontend Work**
+
+TODO: Briefly describe what the frontend worked on and why you believe this is an even division of work. For context of what backend teams worked on, read the paragraph above.
 
 ## 3. Sub-team Responsibilities
 
