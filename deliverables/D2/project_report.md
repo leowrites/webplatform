@@ -57,7 +57,7 @@ With this said, for this deliverable, none of our software interacts with the C+
 
 **Division of Work**
 - Subteam 1 is made up of Leo and Justin. At a high level (to be described in more detail in part 3), subteam 1 is working on the backend **TODO: fill in the entities your subteam is responsible for and built**.
-- Subteam 2 is made up of Max and Pierre. At a high level (to be described in more detail in part 3), subteam 2 is working on the backend by building the jobs entities and relationships with other entities (most notably, authorization of jobs). 
+- Subteam 2 is made up of Max and Pierre. At a high level (to be described in more detail in part 3), subteam 2 is working on the backend by building the jobs entities and relationships with other entities (most notably, authorization of users to access jobs). 
 - Subteam 3 is made up of Jason and Juan. At a high level (to be described in more detail in part 3), subteam 3 is working on the frontend by **TODO: fill in what you built**.
 
 **Rationale for Division of Work**
