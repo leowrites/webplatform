@@ -60,7 +60,8 @@ With this said, for this deliverable, none of our software interacts with the C+
 - Subteam 2 is made up of Max and Pierre. At a high level (to be described in more detail in part 3), subteam 2 is working on the backend by building the jobs entities and relationships with other entities (most notably, authorization of jobs). 
 - Subteam 3 is made up of Jason and Juan. At a high level (to be described in more detail in part 3), subteam 3 is working on the frontend by **TODO: fill in what you built**.
 
-**Rationale for Division**
+**Rationale for Division of Work**
+
 Since we are building a full-stack application, we had several options. Initially we considered having every subteam works as a full-stack engineer (i.e. is responsible for implementing both entities and relationships in the ER diagram, and the UI). However, considering that every member has different strengths and weaknesses, we decided that this method to divide work seems fair on the surface but may lead to some inefficiencies (of not using everyone's stregnths to the fullest extent). Additionally, having more teams to handle the backend models could potentially fragment each team's responsibilities into smaller components, leading to increased challenges and friction during the process of merging the backend code together. Thus, we decided that subteam 3 can work on the frontend while the 2 other subteams can work on the backend (based on our team member's tech stack preference and strengths). 
 
 **Rationale for Division of Backend Work**
