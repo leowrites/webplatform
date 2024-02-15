@@ -32,7 +32,7 @@ We want to build a full-stack Django application that serves as a front-end UI f
 
 Furthermore, the first milestone (ER diagrams and UX prototype) requested by our clients have been completed. 
 
-**TODO: link ER diagram (just use the one on google docs please)**
+<img src="ER-diagram.png" alt="ER diagram">
 
 **TODO: link Figma and make it public for TA to access**
 
