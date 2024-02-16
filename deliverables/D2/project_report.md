@@ -56,7 +56,7 @@ With this said, for this deliverable, none of our software interacts with the C+
 <!-- (Write 1-4 paragraphs on how you decided to divide the project and why. Explain the rationale behind your team's division of labor. If possible, include a software architecture diagram showing how each component connects to the others.) -->
 
 **Division of Work**
-- Subteam 1 is made up of Leo and Justin. At a high level (to be described in more detail in part 3), subteam 1 is working on the backend **TODO: fill in the entities your subteam is responsible for and built**.
+- Subteam 1 is made up of Leo and Justin. At a high level (to be described in more detail in part 3), subteam 1 is working on the backend by handling authentication, and the API for user and organization management, job configuration workflows, and job results processing. 
 - Subteam 2 is made up of Max and Pierre. At a high level (to be described in more detail in part 3), subteam 2 is working on the backend by building the jobs entities and relationships with other entities (most notably, authorization of users to access jobs). 
 - Subteam 3 is made up of Jason and Juan. At a high level (to be described in more detail in part 3), subteam 3 is working on the frontend by **TODO: fill in what you built**.
 
