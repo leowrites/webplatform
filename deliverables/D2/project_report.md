@@ -82,7 +82,7 @@ TODO: fill in your responsibilies.
 
 **Subteam 2**
 
-TODO: fill in your responsibilities.
+Subteam 2 implemented the Job model and an API for managing said model (i.e. django models, views, serializers, permissions classes surrounding the job functionality). Further, this extended to most of the Job model's relationships, such as describing who owns a specific job, who is capable of interacting with a specific job (view or execute), and which job configuration the job would be utilizing for parameterizing the simulation. The primary functions of jobs, accessible through an API, were also implemented by our subteam (not including those which interact with the future cloud infrastructure to be implemented in a later deliverable). Such API routes include job CRUD: specifically being able to create, read and delete job instances. Further, the ability to manage job permissions, by user, has been implemented. This provides the ability to designate which users may view or interact with jobs. This is done through a route allowing for a user to be given one of three user access., no access, view access, and edit access. We then implemented Django permission classes, associated with these user groups, that manage who may utilize any of the API routes associated with a single job depending on the users permission class. Our responsibilities also included two placeholder routes for creating a stream to AWS cloudwatch or commanding the AWS scheduler, as these functionalities are planned to be fully implemented in future deliverables once cloud infrastructure is integrated. A more in depth description of motivations and intricacies associated with the implementation of the jobs is indicated in our subteam report.
 
 **Subteam 3**
 
