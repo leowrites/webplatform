@@ -47,10 +47,6 @@ This answer is mostly similar to the ones provided on deliverable 1. Differences
 
 With this said, for this deliverable, none of our software interacts with the C++ executable. In the future, it is not intended for us to modify the C++ source code either. 
 
-**Differences**
-- Additionally, our client has existing AWS infrastructure provisioned using Terraform. They have already created various cloud services (e.g. ECR, ECS, S3, IAM, etc.) that will be used by our team for future phases.
-- Notably, since ECR (to store and shared Docker images) and ECS (to deploy Docker images pushed to ECR) have already been set up on AWS. This is helpful in streamlining the deployment process for subteams 1 and 2 who are responsible for building the backend. Subteam 3 is doing a separate deployment of their frontend application on **TODO: fill in where you're deploying the frontend**.
-
 ## 2. Division of the Project
 
 <!-- (Write 1-4 paragraphs on how you decided to divide the project and why. Explain the rationale behind your team's division of labor. If possible, include a software architecture diagram showing how each component connects to the others.) -->
