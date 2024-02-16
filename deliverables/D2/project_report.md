@@ -43,7 +43,7 @@ The Figma document with the UI designs can be found [here](https://www.figma.com
 
 <!-- (Write one paragraph introducing any existing software or infrastructure, if applicable. If your software is built on top of or in conjunction with other software, mention it here.) -->
 
-This answer is mostly similar to the ones provided on deliverable 1. Differences will be noted.
+This answer is similar to the ones provided on deliverable 1. 
 
 - We are the first team to work on this web service with the goal of making our partner's C++ simulation user friendly and available to the public. They expect this project along with their cutting edge simulation model to last a long time and make significant impact by assiting Canadian health officials, epidemiologists, public policy-makers, and healthcare engineers.
 - Our product is meant to make the simulation tool more accessible to non-technical users and easier to use (i.e. by interacting with a UI instead of modifying text files and running an executable) by exposing the backend through a web application.
