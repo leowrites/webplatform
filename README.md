@@ -15,19 +15,15 @@ PanSim's MVP includes a wide array of features
  * Dashboard for viewing recently run and creating new simulations
  * User roles (access to run simulations, access to only view past simulations)
  * Secure Authentication
- * Real-time feedback for simulation progress
- * Export options (CSV, PDF)
- * Notification system for notifying users when their jobs' progress state chang
+ * Notification system for notifying users when their jobs' progress state change
  * A well-structured MySQL database system for storing completed jobs and user information.
  * Mobile responsive UI and a modern minimal flat UX design
 
-​
 ## Instructions
 As an end-user, to utilize PanSim:
 1. Create an account with proper authorization from the principal organization
 2. If given read-access, a completed simulation can be selected from the list of completed jobs. Afterwards, a dashboard will display the data associated with the completed simulation via various visualizations.
 3. If given access to complete simulations, the user can create jobs through the sidebar. The sidebar includes various parameters for simulation properties. Once ran, a progress bar will indicate the progression before the simulation's completion. Completed simulations are viewed through the same method as read-only users.
-
  
  ## Development requirements
  * What are the technical requirements for a developer to set up on their machine or server (e.g. OS, libraries, etc.)?
@@ -71,3 +67,7 @@ Copyright (c) 2024 PanSim
 All rights reserved.
 
 This software and associated documentation files (the "Software") are the property of PanSim and are protected by copyright laws. No part of the Software may be used, copied, modified, distributed, or disclosed in any form without the prior written consent of PanSim.
+
+**Reasoning for Licensing**
+- Both the simulation software (created by PanSim) and the web application software (created by students) are intended to be close-source.
+- PanSim has invested significant time and efforts into researching cutting-edge pandemic simulations techniques. By restricting unauthorized use, copying, modification, distribution, or disclosure of the software, PanSim can continue to innovate and research while maintaining a competitive edge in the market.
