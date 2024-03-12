@@ -66,7 +66,8 @@ The following coding conventions will be employed by the development team:
 3. Mandatory comment distinguishing a synopsis of functionality for each module
 
  ## Licenses 
- <!-- Keep this section as brief as possible. You may read this [Github article](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/licensing-a-repository) for a start.
-​
- * What type of license will you apply to your codebase? And why?
- * What affect does it have on the development and use of your codebase? -->
+Copyright (c) 2024 PanSim
+
+All rights reserved.
+
+This software and associated documentation files (the "Software") are the property of PanSim and are protected by copyright laws. No part of the Software may be used, copied, modified, distributed, or disclosed in any form without the prior written consent of PanSim.
