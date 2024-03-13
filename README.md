@@ -8,60 +8,75 @@ morLAB is directed by Professor Dionne M. Aleman. The project leaders of the Pan
 * Nojan Norouzi (me@nojan.me)
 
 ## Project Description
-Currently, morLAB would like to provide morPOP as a tool for epidemiologists, public policy-makers, and healthcare engineers to utilize. However, the current interface requires users to posses access to capable hardware and a high knowledge floor of software to set up their machine to run morPOP. ​The objective of this project is to create PanSim, a full-stack Django application which will operate as a UI for utilizing morPOP via an API engine.
+Currently, morLAB would like to provide morPOP as a tool for epidemiologists, public policy-makers, and healthcare engineers to utilize. Most of the end users are non-technical. However, the current interface involves running the C++ simulation program in the console.
+
+This poses 2 challenges.
+1. Users may not have access to capable hardware to exploit the parallelized C++ program.
+2. Users may not have technical knowledge to set up required packages (e.g. install MPI) on their machine to run pandemic simulation.
+
+This makes morLAB's current interface extremely inaccessible to its end users. The objective of this project is to create PanSim, a full-stack Django application which will operate as a UI for utilizing morPOP. By providing a user-friendly UI while offering additional functionalities (e.g. authentication, authorization of jobs), the goal is to make morLAB more accessible to non-technical users.
 
 ## Key Features
-PanSim's MVP includes a wide array of features
- * Dashboard for viewing recently run and creating new simulations
- * User roles (access to run simulations, access to only view past simulations)
+Our application is made up of a frontend and a backend. Here are some of the features that have been completed by D3.
+- Frontend
+  - a login page
+  - displays jobs that are readable by a user (i.e. jobs where the user is a reader or owner of the job)
+  - allows users to create new jobs via configuration files uploads
+  - connects to the backend
+- Backend
+  - provides a set of RESTful APIs for the frontend to implement the features discussed above
+  - integrates with AWS
+    - job configuration files are stored in S3
+    - jobs are ran on Batch
+
+In terms of MVP features (discussed in D1), we have completed the following
+ * Dashboard for viewing recently ran/created jobs
+ * User roles (e.g. as owner, reader) of a job
  * Secure Authentication
- * Notification system for notifying users when their jobs' progress state change
  * A well-structured MySQL database system for storing completed jobs and user information.
  * Mobile responsive UI and a modern minimal flat UX design
 
-## Instructions
-As an end-user, to utilize PanSim:
-1. Create an account with proper authorization from the principal organization
-2. If given read-access, a completed simulation can be selected from the list of completed jobs. Afterwards, a dashboard will display the data associated with the completed simulation via various visualizations.
-3. If given access to complete simulations, the user can create jobs through the sidebar. The sidebar includes various parameters for simulation properties. Once ran, a progress bar will indicate the progression before the simulation's completion. Completed simulations are viewed through the same method as read-only users.
- 
- ## Development requirements
- * What are the technical requirements for a developer to set up on their machine or server (e.g. OS, libraries, etc.)?
- * Briefly describe instructions for setting up and running the application. You should address this part like how one would expect a README doc of real-world deployed application would be.
- * You can see this [example](https://github.com/alichtman/shallow-backup#readme) to get started.
+For the last 2 deliverables, we will work on 
+ * Notification system for notifying users when their jobs' progress state change (e.g. from running to completed)
+ * Bug fixes and polishing the frontend
 
- 1. morPOP: openmpi is a required dependency:
- * Linux: `sudo apt install openmpi-bin openmpi-common libopenmpi-dev`
- * Mac: `brew install openmpi`
- 2. Running the Django Server:
- First, navigate to the directory where `manage.py` is located. This is usually the main project directory. 
-    Then, you can start the Django server with the following command:
+## Accessing the Deployed Application
+TODO: verify this is where frontend deploys their work
 
-    ```bash
-    python manage.py runserver
-    ```
+The web application (frontend) is deployed on [https://morpop-pansim.vercel.app/](https://morpop-pansim.vercel.app/). 
 
-    By default, the server runs on `http://127.0.0.1:8000/`. You can access the application by opening this URL in your web browser.
- 
- ## Deployment and Github Workflow
-Given that morPOP is proprietary and maintaining close-source, including the future development of PanSim, all development will occur within morLAB's private repositories.
+**Additional Notes**
+- While irrelevant to testing, the backend is deployed on AWS ECS.
+- In future deliverables, we also plan to deploy the frontend on AWS.
 
-The Github workflow centers around fulfilling tickets created within our Linear team. Tickets will be completed in separate branches, to be later merged into main via a descriptive pull request after another group member has thoroughly reviewed the code.
+## Testing Instructions
+TODO: add video or GIFs demo'ing the application.
 
-The development team will also be closely monitored and led by the partner's two project leads. Who have expressed strong capability and interest in aiding and guiding the development of PanSim.
-
-This workflow structure has been chosen to allow accountability between teammates for work commitment while also allowing progress to be transparent to the partner's project leads.
-
- ## Coding Standards and Guidelines
- <!-- Keep this section brief, a maximum of 2-3 lines. You would want to read through this [article](https://www.geeksforgeeks.org/coding-standards-and-guidelines/) to get more context about what this section is for before attempting to answer.
-  * These are 2 optional resources that you might want to go through: [article with High level explanation](https://blog.codacy.com/coding-standards-what-are-they-and-why-do-you-need-them/) and [this article with Detailed Explanation](https://google.github.io/styleguide/)
-​ -->
+## Coding Standards and Guidelines
 The following coding conventions will be employed by the development team:
 1. Limited use of global variables
-2. Naming conventions consistent to the language being coded in (camelCase for JavaScript, snake_case for Python)
+2. Naming conventions consistent to the language being coded in (`camelCase` for JavaScript, `snake_case` for Python)
 3. Mandatory comment distinguishing a synopsis of functionality for each module
 
- ## Licenses 
+## Git/GitHub workflow
+1. Create an issue for a task that needs to be completed.
+2. Create a new remote branch for the issue.
+3. Create a new branch locally to work on the issue.
+4. Regularly merge changes from `main` to sync local branch with latest changes from the `main` branch on the remote to avoid merge conflicts.
+5. Before commiting, perform a pre-commit.
+   - This will apply Python linters for the backend code and JavaScript linters for the frontend code.
+   - It will also run unit tests.
+   - This helps maintain code quality and verify correctness.
+6. Commit changes.
+7. Push changes to the remote branch created in step 2.
+8. Create a pull request.
+9. Code review occurs (if reviewer(s) are requested) and necessary changes are made.
+10. Squash and merge is recommended to maintain clean Git logs in main branch.
+11. A workflow run (set up with GitHub Actions) will run tests, ensuring correctness of our application.
+
+Lastly, note that this workflow is set up by us (the students) in morLAB's private repositories.
+
+## Licenses 
 Copyright (c) 2024 PanSim
 
 All rights reserved.
