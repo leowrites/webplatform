@@ -50,7 +50,7 @@ The web application (frontend) is deployed on [https://morpop-pansim.vercel.app/
 - In future deliverables, we also plan to deploy the frontend on AWS.
 
 ## Testing Instructions
-TODO: add video or GIFs demo'ing the application.
+This video demonstrates all the features of the application: [https://youtu.be/m-rHh8NPSRI](https://youtu.be/m-rHh8NPSRI)
 
 ## How the Application was Built
 **Backend**
