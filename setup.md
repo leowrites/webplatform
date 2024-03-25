@@ -43,7 +43,7 @@ There are 2 simple scripts you can run.
 # To set up your environment (you only need to do this once): 
 sh startup.sh
 
-# To run the backend, run the following command.
+# To run the backend:
 sh run.sh
 ```
 
@@ -62,9 +62,10 @@ Note that
 ### Local Database
 In production, the backend uses AWS RDS. However, we recommend setting up a local database for testing purposes since a firewall is set up on RDS which makes it harder to test with. As such we recommend creating a test database or using a free database like [ElephantSQL](https://www.elephantsql.com/) for local testing purposes. 
 
-If you are using a test database, it is a **requirement to create and population an `.env` file** (which is not on GitHub due security concerns).
+If you are using a test database, it is a **requirement to create and populate an `.env` file** (which should not be pushed to GitHub for security reasons).
 
 ```shell
+cd morpop-django
 touch .env
 vim .env
 ```
@@ -84,7 +85,7 @@ DEBUG=
 
 ### Tests
 ```sh
-# runs tests for all Django apps.
+# To run tests for all Django apps:
 python manage.py test
 ```
 
@@ -101,16 +102,16 @@ This section mainly discusses how to set up the development environment for runn
 
 Ensure that the following has been installed:
 
-- Node.js and npm. These can be downloaded from [here](https://nodejs.org/en/download/).
+- Node.js and npm
+  - These can be downloaded from [here](https://nodejs.org/en/download/).
 
 ## Setup
-1. Navigate to the frontend directory:
-```sh
-cd morpop-django/frontend
-```
 
-2. Install the dependencies
 ```sh
+# To navigate to the frontend directory:
+cd morpop-django/frontend
+
+# To install the dependencies:
 npm install
 ```
 
@@ -119,12 +120,13 @@ The environment variables for interacting with backend will  need to be configur
 
 1. Rename `.env.example` to `.env`
 2. Uncomment the variable `REACT_APP_API_URL`
-3. Change the value to the preferred API endpoint for the frontend to call (i.e. `http://localhost:8000` if running locally on port 8000)
+3. Change the value to the preferred API endpoint for the frontend to call (e.g. use `http://localhost:8000` if running locally on port 8000)
 
 ## Running the Application
-Once the environment variables have been set up and packages installed, the application can be started:
+Once the environment variables have been set up and packages have been installed, the application can be started:
 
 ```sh
+# To start the application:
 npm start
 ```
-This will start the application in development mode. Accesible through http://localhost:3000.
+This will start the application in development mode and the frontend is accesible through `http://localhost:3000`.
