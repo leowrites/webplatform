@@ -95,4 +95,36 @@ Note that all these tests are local in the sense that they do not affect anythin
 We use a basic [pre-commit](https://pre-commit.com/) setup for automatic code formatting and style consistency. The hooks we use are specified in `.pre-commit-config.yaml`. We recommand you to follow the basic installation instructions to benefit from automatic code formatting.
 
 # Frontend
-TODO: fill this out
+This section mainly discusses how to set up the development environment for running the frontend locally.
+
+## Prerequisites
+
+Ensure that the following has been installed:
+
+- Node.js and npm. These can be downloaded from [here](https://nodejs.org/en/download/).
+
+## Setup
+1. Navigate to the frontend directory:
+```sh
+cd morpop-django/frontend
+```
+
+2. Install the dependencies
+```sh
+npm install
+```
+
+## Environment Variables
+The environment variables for interacting with backend will  need to be configured for the frontend application to run correctly. An example environment variables file is stored in `/frontend/.env.example`. The example assumes the backend is running locally at `http://localhost:8000`; however, any valid backend URL can be utilized:
+
+1. Rename `.env.example` to `.env`
+2. Uncomment the variable `REACT_APP_API_URL`
+3. Change the value to the preferred API endpoint for the frontend to call (i.e. `http://localhost:8000` if running locally on port 8000)
+
+## Running the Application
+Once the environment variables have been set up and packages installed, the application can be started:
+
+```sh
+npm start
+```
+This will start the application in development mode. Accesible through http://localhost:3000.
