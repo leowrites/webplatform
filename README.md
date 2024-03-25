@@ -1,7 +1,7 @@
 # PanSim by morLAB
 
 ## Developer Documentation
-If you are a developer working on PanSim (e.g. a future CSC301 student), please take a look at [setup.md](https://github.com/csc301-2024-s/19-morLAB/blob/main/setup.md) to for environment set up.
+If you are a developer working on PanSim (e.g. a future CSC301 student), please take a look at [setup.md](https://github.com/csc301-2024-s/19-morLAB/blob/main/setup.md) for environment set up.
 
 ## Partner Intro
 The Medical Operations Research Lab (morLAB) is a part of the Department of Mechanical & Industrial Engineering at the University of Toronto. morLAB focuses on developing operational research and artificial intelligence tools.
@@ -42,7 +42,9 @@ In terms of MVP features (discussed in D1), we have completed the following
 In D4, we mainly worked on non-functional requirements. There are several focuses.
 - Frontend
   - Bug fixes
-  - Polishing the frontend (e.g. adjusting button colors based on client's preferences)
+  - Polishing the frontend
+    - adjusting button colors based on client's preferences
+    - removing input fields for configurations that can be specified through configuration files (i.e. maintaining a single source of truth)
 - Backend
   - Adjusting the Batch script to make job submissions more flexible (e.g. allowing users to specify a root file which contains information about where parameter files are found)
   - Modifying the script that writes simulation results to the database to avoid storing unnecessary data (after consulting the clients' opinion), thus optimizing database query performance and reducing storage costs.
@@ -50,23 +52,22 @@ In D4, we mainly worked on non-functional requirements. There are several focuse
   - Continuous deployment has been added in this deliverable to ensure the velocity of future development.
 
 ### Reflection of Key Features Completed
-Overall, looking at the user stories suggested (see [our response to question 4 of D1](https://github.com/csc301-2024-s/19-morLAB/blob/main/deliverables/D1/planning.md#q4-what-are-the-user-stories-that-make-up-the-minumum-viable-product-mvp)). We have completed 6 out of 7 user stories. The one user story we did not complete is related to performing statistical analysis to compare the simulation results of 2 or more jobs. 
+Overall, looking at the user stories suggested (see [our response to question 4 of D1](https://github.com/csc301-2024-s/19-morLAB/blob/main/deliverables/D1/planning.md#q4-what-are-the-user-stories-that-make-up-the-minumum-viable-product-mvp)), we have completed 6 out of 7 user stories. The one user story we did not complete is related to performing statistical analysis to compare the simulation results of 2 or more jobs. 
 
 Overall, we believe that this is extremely great progress for various reasons.
 
 1. **Robustness of Software**: The 6 user stories have been completed in an extremely robust fashion.
-   - Specifically, we mean that non-functional requirements have been considered very carefully by the development team (discussed above when we discuss changes made in D4).
+   - Specifically, non-functional requirements have been considered very carefully by the development team (as mentioned above when discussing changes made in D4).
    - For instance,
      - The frontend bug fixes and polishing makes the application more user friendly.
      - The backend adjustments to Batch script (though not visible to end users) make the application more user friendly as users have more freedom in creating their job configuration files.
      - The backend adjustments to scripts that write results to database are crucial for the backend to be highly performant and is also an important consideration from a financial standpoint.
    - Overall, this reflects the philosophy of our development team to ship robust features with high velocity.
 2. **Expertise Limitation**: Our team's expertise lies in software development, not statistics nor pandemics.
-   - We lack significant expertise in statistics and pandemics.
-   - As a team, we believe that it is crucial to recognize the boundaries of our team's expertise to deliver a high-quality product within the alloted time frame of 2 months.
+   - As a team, we believe that it is crucial to recognize the boundaries of our team's expertise to deliver a high-quality product within the allotted time frame of 2 months.
    - It would not have been a good use of time to research about statistics or pandemics as it would have prevented us from completing other user stories that are at the core of the product we want to build.
 3. **Role of Our Team within morPOP**: It has been well-defined since the beginning of the project that our team is responsible for building a wrapper around the C++ code to provide user-friendly interfaces and visualization for results.
-   - Given the lack of ability to perform such statistical analysis with the client's existing C++ softare along with our lack of expertise (i.e. the previous point), we do not have the necessary prerequisites to tackle this user story.
+   - Given the lack of ability to perform such statistical analysis with the client's existing C++ softare along with our lack of expertise (i.e. the previous point), we do not have the necessary skills or resources to tackle this user story.
 
 ## Accessing the Deployed Application
 As mentioned, we split our application into 2 components, a frontend and a backend.
@@ -77,8 +78,8 @@ The web application (frontend) is deployed on Vercel at [https://morpop-pansim.v
 ### Backend Documentation
 The backend is deployed on AWS ECS but this is not extremely relevant for testing purposes. With this said, the backend documentation is found at at [https://django.dev.pansim.ca/swagger/](https://django.dev.pansim.ca/swagger/)
 
-## Testing Instructions
-This video demonstrates all the features of the application: [https://youtu.be/m-rHh8NPSRI](https://youtu.be/m-rHh8NPSRI)
+## Testing Instructions / Demo
+This video demonstrates the core features of the application: [https://youtu.be/m-rHh8NPSRI](https://youtu.be/m-rHh8NPSRI)
 
 ## Technical Discussions
 This section mainly discusses how various components of our software is built, and explaining how we chose our technology stack. Note that this is also where we discuss the key learnings from each component of the software.
@@ -86,17 +87,16 @@ This section mainly discusses how various components of our software is built, a
 ### Backend
 - The backend was built using Django Rest Framework (DRF), a framework for developing RESTful APIs.
 - **Reflection**: In retrospect, we chose to use DRF for various reasons.
-  - Vanilla Django allows for separation of concerns by separating a project into various application. This benefit of Django carries over to DRF. This has allowed us to separate the entities we are concerned with based on the ER diagram we created in deliverable 1.
-  - It allows for minimal friction when merging changes in D2, only requiring changing some import paths (e.g. to have job's foreign keys point to actual job configurations instead of dummy job configurations).
+  - Vanilla Django allows for separation of concerns by separating a Django project into various Django apps. This benefit of Django carries over to DRF. This has allowed us to separate the entities we are concerned with based on the ER diagram we created in deliverable 1.
+  - It allows for minimal friction when merging changes in D2, only requiring changing some import paths (e.g. to have job's foreign key point to actual job configurations instead of dummy job configurations).
   - RESTful APIs are also a common way to ensure applications are stateless for scalability purposes.
   - ORMs are a great way to abstract away the details of working with a database. Without an ORM, we would not be able to explore new features at the same velocity we did.
-- **Learnings**: Django and DRF are extremely powerful and offer features that simplifed backend development tremendously.
-  - Django supports a lot of functionalities natively that simplify backend development.
-    - Cloud integration with S3 is extremely simple and we minimally interact with AWS boto3 SDK and instead, simply define some settings in our project directory to connect to our S3 buckets. Note that we still have to use AWS boto3 SDK to submit jobs to AWS Batch.
-    - Django also supports JWT application which makes authentication extremely simple to implement.
+- **Learnings**: Django and DRF are extremely powerful and offer features (e.g. cloud integration, and authentication) that simplifed backend development tremendously.
+  - Cloud integration with S3 is extremely simple and we minimally interact with AWS boto3 SDK and instead, simply define some settings in our project directory to connect to our S3 buckets. Note that we still have to use AWS boto3 SDK to submit jobs to AWS Batch.
+  - Django also supports JWT authentication (by installing a few Django apps) which makes authentication extremely simple to implement.
 - **Maintainability**: Django projects are easy to maintain for various reasons.
   - The separation of concerns described above is the main reason why Django projects are maintainable.
-  - At the same time, we have unit tests and integration tests for all our Django apps and this ensures correctness can be accurately defined (through the tests) and verified as changes are made (by running the tests).
+  - At the same time, we have unit tests and integration tests for all our Django apps and this ensures correctness can be accurately defined (through the tests) and verified (by running the tests) as changes are made.
 
 ### Cloud Architecture
 
@@ -105,7 +105,7 @@ Here is a diagram summarizing the cloud architecture.
 
 - **Technical Details**: Here are several points that are not obvious from the diagram above.
   - The backend containers (see backend deployment below) are ran on EC2 instances.
-  - Route 53 serves both as a DNS service but also as a load balancer since we use it in combination with ELB (elastic load balancer) which is not shown in the diagram above. Traffic is routed to ELB first before being forwarded to EC2.
+  - Route 53 serves both as a DNS service but also as a load balancer since we use it in combination with ELB (elastic load balancer) which is not shown in the diagram above. Traffic is routed to ELB first before being forwarded to EC2 instances.
   - As a result, there can be multiple EC2 instances that are running the backend containers (see backend deployment below) for horizontal scalability.
   - Currently, a job simulation result now stores a AWS Cloudwatch log stream name. In the future, this will enable us to tail the Cloudwatch logs to stream these results back to the users.
   - AWS Cloudwatch can also be used for observability and track metrics for auto-scaling our application (i.e. adding or shutting off EC2 instances as needed) to further improve the scalability of the backend.
@@ -116,30 +116,32 @@ Here is a diagram summarizing the cloud architecture.
     - Storage: We use S3 to store configuration files uploaded by users.
     - Batch Processing: We defined job queues on AWS Batch to run jobs in a FIFO fashion (as requested by our clients).
     - Observability: We use Cloudwatch for purposes of observablility for user's job results and also the application (e.g. autoscaling EC2 instances).
-    - Database: Through less relevant to the current state of the product, RDS is a distributed and highly scalable database whil eoffering simple setup and operations. This will make it easier to scale the application in the future compared to hosting the databases ourselves.
+    - Database: Through less relevant to the current state of the product, RDS is a distributed and highly scalable database while offering simple setup and operations. This will make it easier to scale the application in the future compared to hosting the databases ourselves.
 - **Learnings**: It is important to research and read documentation of AWS services (and really any cloud provider's service) before starting development to avoid wasting time.
   - The abundance of services to pick from and the reliability of the services offered by AWS offer high potential to build apps that scale.
   - However, the abundance of services makes it hard to pick what services to use while ensuring we are meeting our non-functional requirements.
-  - For instance, we initially tried to use AWS Lambda as the batch processing component. However, the 15 minutes limit of an invocation of Lambda make it undesirable for our clients use case which requires hours for a large simulation job to run. This resulted in wasted development time.
+  - For instance, we initially tried to use AWS Lambda as the batch processing component. However, the 15 minutes limit of an invocation of Lambda make it undesirable for our clients' use case which requires hours for a large simulation job to run. This resulted in wasted development time.
 - **Maintainability**: The cloud infrastructure we've created is extremely maintainable.
-  - Throughout development, we have ensured to use best practices like environment variables, and Terraform secrets to ensure sensitive information (e.g. passwords) or information that is prone to change (e.g. bucket names where we store files) are securely stored and managed.
+  - Throughout development, we have ensured to use best practices like environment variables, and Terraform secrets manager to ensure sensitive information (e.g. passwords) or information that is prone to change based on development environment (e.g. bucket names where we store files) are securely stored and managed.
   - As mentioned, we are using Terraform, thus ensuring that changes are provisioned and rollbacks can be easily made in case any changes break the infrastructure.
 
 ### Frontend
-- The frontend was designed using Figma in D2. However, some pages have been changed due to limitations of backend (e.g. it is not realistic to have a progress bar displaying the percentage completion of job since there is no way for the backend to track this), or removed due to the incomplete user story (i.e. the statistical comparison of jobs user story discussed above). The frotnend is built using ReactJS and ChakraUI component library.
+- The frontend was designed using Figma in D2. However, some pages have been changed due to limitations of backend (e.g. it is not realistic to have a progress bar displaying the percentage completion of job since there is no way for the backend to track this), or removed due to the incomplete user story (i.e. the statistical comparison of jobs user story discussed above). The frontend is built using ReactJS and ChakraUI component library.
 - **Reflections**: Both ReactJS and ChakraUI are good choices.
   - All 3 members (Jason, Pierre, Juan) who worked on the frontend are familiar with the technology.
   - The ChakraUI component library provides a wide variety of pre-styled components that cover a wide range of UI needs. The customizability of these components and simple integration into a React application allow us to offer modern style to UI components while ensuring rapid development.
 - **Learnings**: It is important to consider familiarty with a technology when picking a technology stack.
   - We initially considered to use newer technology (e.g. Svelte as the frontend framework) that our team was less familiar with.
-  - In retrospect, it would have been a bad choice to go with technology that the entire team is less familiar with as it would undoubtedly down development velocity.
-  - At the end of the day, end users don't care about what technology we use and care that they have a reliable product that is simple to use.
+  - In retrospect, it would have been a bad choice to go with technology that the entire team is less familiar with as it would undoubtedly slow down development velocity.
+  - At the end of the day, end users don't care about what technology we use and instead, care that they have a reliable product that is simple to use.
+
+Overall, our choice of technology stack was good mostly for reasons we envisioned. But throughout the project, we also learned more about the advantages of the technology stack we picked.
 
 ## Non-Technical Skills Key Learning
 
 **Scoping**: One of the soft skills that we gained the most from this experience thus far is how to scope by extracting important details from clients. While the majority of the members on this team have professional experience through internships, the opportunity to scope is quite rare. In the case of internships, many of us find ourselves with a project whose requirements are already well-defined by our mentors and/or managers. This served as a great opportunity to own a project (from its inception) end-to-end by starting with requirements gathering. We are certain that our persistence to navigate through a new experience filled with uncertainties and setbacks during this opportunity has made us better software engineers from a non-technical standpoint.
 
-**Task Tracking**: Task tracking through software like Jira or GitHub Issues is crucial. A lot of the requirements that our clients communicate with us are through texts (multiple paragraphs) or virtual meetings. It is unfortunate that we realized the value of task tracking software a bit too late (by D3). Prior to D4, we relied on verbal agreements but this resulted in some confusion amongst ourselves in terms of what to do due to the complex requirements we are working with. When using GitHub Issues in D4, a lot of us felt clearer about what we could do to contribute towards the project.
+**Task Tracking**: Task tracking through software like Jira or GitHub Issues is crucial. A lot of the requirements that our clients communicate with us are through texts (through multiple large paragraphs) or virtual meetings (that span an hour). It is unfortunate that we realized the value of task tracking software a bit too late (by D3). Prior to D4, we relied on verbal agreements but this resulted in some confusion amongst ourselves in terms of what to do due to the complex requirements we are working with. When using GitHub Issues in D4, a lot of us felt clearer about what we could do to contribute towards the project.
 
 **Product Management**: The project also highlights the importance of having a dedicated project manager and leader to oversee and coordinate various aspects of the development process. This role was never filled in our team. As a result, we severely lacked a reliable intermediary to communicate between the two parties, namely the clients and developers. In terms of productivity, a project manager would have been helpful to avoid all 6 members on the team being in 1 hour meetings with clients recurring on a weekly basis. These meetings distract developers from their main responsibility, namely developing software. Moreover, having a single decision maker (instead of having to reach a consensus as a team) would have been helpful to ensure better alignment with timelines and foster a more productive work environment. 
 
@@ -149,6 +151,8 @@ Ths section discusses the CI/CD pipeline that we created in greater detail.
 ### Continuous Integration and Automated Testing
 - Continuous integration (CI) pipelines are set up using GitHub actions to automatically trigger test runs whenver changes are pushed.
 - These tests are a comprehensive suite made up of unit tests and integration tests, ensuring that new features or changes do not introduce regressions and that the overall functionality of the backend remains intact.
+  - The backend tests are found in `<Django app name>/tests.py` where all endpoints of each Django app is thoroughly tested. This gives us confidence that the software we develop is correct.
+  - Due to constraints of time, the frontend does not have tests.
 
 ### Continuous Deployment
 **Backend Deployment**
