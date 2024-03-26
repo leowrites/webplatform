@@ -73,18 +73,17 @@ Overall, we believe that this is extremely great progress for various reasons.
 As mentioned, we split our application into 2 components, a frontend and a backend.
 
 ### Frontend
-The web application (frontend) is deployed on Vercel at [[https://morpop-pansim.vercel.app/](https://morpop-pansim.vercel.app/). ](https://youtu.be/HzpAXr3QQCg
-).
-
-The credentials for login are as follows:
-- username: rajesh
-- password: test123test
+The web application (frontend) is deployed on Vercel at [https://morpop-pansim.vercel.app/](https://morpop-pansim.vercel.app/). 
 
 ### Backend Documentation
 The backend is deployed on AWS ECS but this is not extremely relevant for testing purposes. With this said, the backend documentation is found at at [https://django.dev.pansim.ca/swagger/](https://django.dev.pansim.ca/swagger/)
 
 ## Testing Instructions / Demo
-This video demonstrates the core features of the application: [https://youtu.be/m-rHh8NPSRI](https://youtu.be/m-rHh8NPSRI)
+This video demonstrates the core features of the application: [https://youtu.be/HzpAXr3QQCg](https://youtu.be/HzpAXr3QQCg)
+
+The user credentials used for testing is as follows:
+- username: rajesh
+- password: test123test
 
 ## Technical Discussions
 This section mainly discusses how various components of our software is built, and explaining how we chose our technology stack. Note that this is also where we discuss the key learnings from each component of the software.
