@@ -1,7 +1,10 @@
 # PanSim by morLAB
 
 ## Developer Documentation
-If you are a developer working on PanSim (e.g. a future CSC301 student), please take a look at [setup.md](https://github.com/csc301-2024-s/19-morLAB/blob/main/setup.md) for environment set up.
+If you are a developer working on PanSim (e.g. a future CSC301 student), please take a look at 
+- [setup.md](https://github.com/csc301-2024-s/19-morLAB/blob/main/setup.md) for environment set up.
+- [development.md](https://github.com/csc301-2024-s/19-morLAB/blob/main/development.md) for high-level details about how to develop the backend and frontend.
+- [deployment.md](https://github.com/csc301-2024-s/19-morLAB/blob/main/deployment.md) for deploying the backend and frontend.
 
 ## Partner Intro
 The Medical Operations Research Lab (morLAB) is a part of the Department of Mechanical & Industrial Engineering at the University of Toronto. morLAB focuses on developing operational research and artificial intelligence tools.
