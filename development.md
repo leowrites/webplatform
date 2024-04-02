@@ -136,3 +136,121 @@ We integrate with AWS in the backend either through
 With this said, most of the cloud architecture is managed through Terraform by our partners.
 
 ## Frontend
+
+This section will provide an overview regarding the organization of the frontend code within the project. All files regarding frontend deployment are located within the `frontend/` directory. The directory is organized as follows:
+```
+frontend/
+├── node_modules
+├── public
+│   └── (public assets)
+├── src
+│   ├── assets
+│   │   └── ... various public assets
+│   ├── components
+│   │   └── ... various component files
+│   ├── contexts
+│   │   ├── JobResultContext.js
+│   │   └── UserContext.js
+│   ├── pages
+│   │   ├── Dashboard.jsx
+│   │   ├── Job.jsx
+│   │   ├── JobConfig.jsx
+│   │   ├── JobConfigs.jsx
+│   │   ├── Login.jsx
+│   │   ├── Logout.jsx
+│   │   ├── MyJobs.jsx
+│   │   ├── NewJob.jsx
+│   │   ├── NotFound.jsx
+│   │   ├── PageTemplate.jsx
+│   │   ├── Profile.jsx
+│   │   └── SharedJobs.jsx
+│   ├── services
+│   │   ├── ApiService.js
+│   │   ├── dummyData.js
+│   │   └── ... various service files
+│   ├── App.jsx
+│   ├── index.css
+│   ├── index.js
+│   └── theme.js
+├── .env
+├── .env.example
+├── .gitignore
+└── package.json
+```
+
+The description of important files and directories are as follows:
+- **`node_modules`**: Contains dependency information, created upon running `npm isntall` within the `frontend/` directory. Ignored by git via `.gitignore`
+
+- **`public`**: This directory contains public assets such as images, fonts, and favicon.ico. These assets are served by the web server directly to the client without any processing.
+
+- **`src`**: This directory contains the source code for the frontend application. It is further organized into subdirectories:
+  - **`assets`**: Contains various public assets used in the application such as images, icons, and stylesheets.
+
+  - **`components`**: Houses the custom reusable React components used throughout the application.
+
+  - **`contexts`**: Contains React context providers used for managing global state across components. `JobResultContext.js` caches job result information to improve loading times and `UserContext.js` maintains a user context to facilitate consistent authorization after log in.
+
+  - **`pages`**: Includes the `jsx` files containing components representing the primary individual pages/routes of the application. Each page typically corresponds to a specific URL route. Examples include `Dashboard.jsx`, `Job.jsx`, `Login.jsx`, etc.
+
+  - **`services`**: Contains utility files responsible for interacting with external services or APIs. `ApiService.js` handles communication with the backend API, which the other service files utilize to communicate to the backend. `dummyData.js` might provide mock data representative of backend reponses, useful testing purposes.
+
+  - **`App.jsx`**: The root component of the React application. It orchestrates the rendering of different components based on the application's routing logic. Contains routing logic for serving page components.
+
+  - **`index.css`**: Global styles applied to the entire application.
+
+  - **`index.js`**: The entry point of the frontend application. It initializes the React app and renders the root component (`App.jsx`) into the DOM.
+
+  - **`theme.js`**: Contains theme-related configurations or customizations for styling the application using libraries like Material-UI.
+
+- **`.env`**: Configuration file containing environment-specific variables used in the frontend code. Not committed to version control due to avoid constant rewriting during testing.
+
+- **`.env.example`**: An example template of the `.env` file, providing a reference for required environment variables.
+
+- **`.gitignore`**: Specifies intentionally untracked files to ignore, including `node_modules` directory, build outputs, and environment-specific files.
+
+- **`package.json`**: Metadata file for the frontend application, containing dependencies, scripts, and other project configurations. It's used by npm (Node Package Manager) to manage project dependencies and scripts.
+
+Pages can be created through adding a `jsx` file to the `pages/` directory, afterwards routing must be included in the `app.jsx` file.
+
+
+### Introduction to Fundamental React Concepts (State)
+React's state is a fundamental concept for managing and updating data within components. The current code utilizes very often. State represents the internal state of a component, allowing it to keep track of data that might change over time due to user interactions, network requests, or other factors. By utilizing state, React components can dynamically update their appearance and behavior in response to these changes, providing a more interactive and responsive user experience.
+
+**Understanding State:**
+In React, each component can have its own state, which is initialized in the component's constructor using this.state. State should be considered as private to the component and should not be directly modified outside of the component.
+
+**Using State in Development:**
+To use state in development, follow these steps:
+1. Import dependencies:
+```jsx
+import React, { useState } from 'react';
+```
+
+2. Initialize states:
+```jsx
+function MyComponent() {
+  const [count, setCount] = useState(0);
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+  // Other state variables...
+
+  // Component logic...
+}
+```
+3. Accessing State: Access state variables directly:
+
+```jsx
+return (
+  <div>
+    <p>Count: {count}</p>
+    <p>User is logged in: {isLoggedIn ? 'Yes' : 'No'}</p>
+  </div>
+);
+```
+
+4. Update state through using its update function:
+```jsx
+const incrementCount = () => {
+  setCount(count + 1);
+}
+```
+
