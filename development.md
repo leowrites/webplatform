@@ -253,4 +253,31 @@ const incrementCount = () => {
   setCount(count + 1);
 }
 ```
+### Connect with the backend API
+In React applications, interacting with backend APIs is a common task, typically handled within service functions or custom hooks. These functions encapsulate the API calls, providing a clear separation of concerns within the application. This allows components to remain focused on presentation and user interaction, delegating the responsibility of communicating with the backend to dedicated services.
 
+The service layer in a React application is organized into JavaScript modules that contain functions for performing HTTP requests to the backend. This layer acts as an intermediary between the frontend components and the backend server, ensuring that components are not directly tied to the specific details of API endpoints.
+
+To illustrate, let's consider an AuthService that handles user authentication, including a login function. This service would be responsible for sending the username and password to the backend, handling the response, and managing tokens or session data as needed.
+
+```jsx
+export default class AuthService {
+    static async login(username, password) {
+        return await ApiService.post("/api/token/", { username, password })
+            .then(res => { return res.data })
+            .catch(err => { throw err })
+    }
+    ...
+}
+```
+In this example, ApiService is a custom wrapper around an HTTP client library (Axios) that configures base URLs, headers, and other common settings. AuthService.login method sends a POST request to the backend with the username and password, expecting to receive authentication tokens in response.
+Components can use AuthService to handle login functionality. Here's how you might use it within a login form component:
+```jsx
+AuthService.login(username, password)
+    .then(res => {
+        setToken(res.access)
+        setStatusLoading(false)
+        navigate("/")
+    })
+```
+In this component, AuthService.login is called when the form is submitted. If the login is successful, the user is redirected to the home page, and the token received from the backend is stored for future requests. This separation of concerns makes the code cleaner, easier to manage, and reusable across the application.
