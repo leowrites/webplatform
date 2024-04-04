@@ -82,9 +82,13 @@ The web application (frontend) is deployed on Vercel at [https://morpop-pansim.v
 The backend is deployed on AWS ECS but this is not extremely relevant for testing purposes. With this said, the backend documentation is found at at [https://django.dev.pansim.ca/swagger/](https://django.dev.pansim.ca/swagger/)
 
 ## Testing Instructions / Demo
-This video demonstrates the core features of the application: [https://youtu.be/HzpAXr3QQCg](https://youtu.be/HzpAXr3QQCg)
+Here are various videos demonstrate core features of the application:
+- D5 Demo: [https://youtu.be/UVQQ78EziWE](https://youtu.be/UVQQ78EziWE)
+  - This demo mainly focuses of project introduction and application demo.
+- D4 Demo: [https://youtu.be/HzpAXr3QQCg](https://youtu.be/HzpAXr3QQCg)
+  - This demo mainly focuses on project introduction, application demo, tech stack discussion, and key learnings from CSC301.
 
-The user credentials used for testing is as follows:
+The user credentials used for testing (this applies to both demos) is as follows:
 - username: rajesh
 - password: test123test
 
